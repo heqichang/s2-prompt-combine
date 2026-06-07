@@ -1,0 +1,75 @@
+.variable-inputs {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  overflow: hidden;
+}
+
+.variable-inputs h2 {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e7eb;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.variable-inputs-content {
+  flex: 1;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+}
+
+.variable-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.variable-input-group label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #4b5563;
+  font-family: "Consolas", "Monaco", "Courier New", monospace;
+}
+
+.variable-input-group input {
+  width: 100%;
+  font-size: 13px;
+}
+
+.empty-variables {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .variable-inputs {
+    background-color: #1f2937;
+    border-color: #374151;
+  }
+
+  .variable-inputs h2 {
+    border-bottom-color: #374151;
+  }
+
+  .variable-input-group label {
+    color: #9ca3af;
+  }
+
+  .variable-input-group input {
+    background-color: #111827;
+  }
+
+  .empty-variables {
+    color: #6b7280;
+  }
+}
